@@ -1,0 +1,21 @@
+1. Turn Windows features on or off
+2. Windows Subsystem for Linux on
+3. Restart
+4. bash
+5. Download and install Ubuntu from MS Store
+6. Download the Linux kernel update package
+7. wsl --install
+8. wsl --version
+9. wsl --status
+10. gcc --version
+11. sudo apt install gcc
+12. sudo apt install gedit
+13. lsb_release -a
+14. lsb_release -a
+15. cat /etc/os-release
+16. sudo apt clean
+17. sudo rm -rf /var/lib/apt/lists/*
+18. sudo apt update
+19. sudo apt upgrade -y
+20. lsb_release -a
+21. cat /etc/os-release
